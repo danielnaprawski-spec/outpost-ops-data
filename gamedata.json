@@ -1,0 +1,608 @@
+{
+  "version": 2,
+  "checked": "2026-11-22T22:20:00Z",
+  "summary": "First check: 30 Nikkes released since the built-in data was put together, corrections for Nayuta and Anis: Star, and the current events (SKY ON THE ROCK, the Land Eater Coordinated Operation and the FLIGHT D-DAY login event). Sky's banner date is confirmed.",
+  "units": [
+    {
+      "name": "Marian: Queen",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "F",
+      "wp": "MG",
+      "cls": "A",
+      "mf": "Pil",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-10-29"
+    },
+    {
+      "name": "Cinderella",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "E",
+      "wp": "RL",
+      "cls": "D",
+      "mf": "Pil",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-10-29"
+    },
+    {
+      "name": "Belorta: Pumpkin Witch",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "W",
+      "wp": "RL",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-10-08; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Guilty: Mighty Bunny",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "SR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-09-17; manufacturer not listed"
+    },
+    {
+      "name": "Maiden: Ice Rose",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "E",
+      "wp": "RL",
+      "cls": "D",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-09-17; manufacturer not listed"
+    },
+    {
+      "name": "Guillotine: Winter Slayer",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "AR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-09-17; manufacturer not listed"
+    },
+    {
+      "name": "Sin: Swift Bunny",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "SR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-09-24; manufacturer not listed"
+    },
+    {
+      "name": "Drake: Great Villain",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "E",
+      "wp": "SG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-09-03; manufacturer not listed"
+    },
+    {
+      "name": "Queen",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "F",
+      "wp": "SG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-08-13; manufacturer not listed"
+    },
+    {
+      "name": "Yukiko",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "F",
+      "wp": "MG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-08-20; manufacturer not listed"
+    },
+    {
+      "name": "Laplace: Ultimate Hero",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "A",
+      "wp": "RL",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-07-23; manufacturer not listed"
+    },
+    {
+      "name": "Maxwell: Ordinary Mechanic",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "A",
+      "wp": "SR",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-07-30; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Ark Ranger Black",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "A",
+      "wp": "AR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-06-11; manufacturer not listed"
+    },
+    {
+      "name": "Sakura: Bloom in Summer",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "A",
+      "wp": "AR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-06-11; manufacturer not listed"
+    },
+    {
+      "name": "Rosanna: Chic Ocean",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "A",
+      "wp": "AR",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-06-11; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Cinderella: Crystal Wave",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "I",
+      "wp": "MG",
+      "cls": "A",
+      "mf": "Pil",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-07-02"
+    },
+    {
+      "name": "Dorothy: Serendipity",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "SG",
+      "cls": "A",
+      "mf": "Pil",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-07-02"
+    },
+    {
+      "name": "Marciana: Marine Study",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "I",
+      "wp": "AR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-07-09; manufacturer not listed"
+    },
+    {
+      "name": "Elegg: Boom and Shock",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "MG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-07-09; manufacturer not listed"
+    },
+    {
+      "name": "Prika",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "W",
+      "wp": "SR",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-05-28; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Mint",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "I",
+      "wp": "RL",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-05-14; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Eve",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "I",
+      "wp": "AR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-05-14; manufacturer not listed"
+    },
+    {
+      "name": "Raven",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "I",
+      "wp": "RL",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-05-21; manufacturer not listed"
+    },
+    {
+      "name": "Neon: Vision Eye",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "E",
+      "wp": "RL",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "overspec"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-04-30; manufacturer not listed"
+    },
+    {
+      "name": "Snow Crane",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "W",
+      "wp": "SR",
+      "cls": "D",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-04-09; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Arcana: Fortune Mate",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "F",
+      "wp": "SG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-03-19; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "E.H.",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "A",
+      "wp": "SMG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-03-05; manufacturer not listed"
+    },
+    {
+      "name": "Chisato",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "I",
+      "wp": "SMG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-02-12; manufacturer not listed"
+    },
+    {
+      "name": "Takina",
+      "rarity": "SSR",
+      "burst": 2,
+      "cd": null,
+      "el": "I",
+      "wp": "SR",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-02-19; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Label",
+      "rarity": "SSR",
+      "burst": 1,
+      "cd": null,
+      "el": "I",
+      "wp": "AR",
+      "cls": "D",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Pick-up from 2026-01-15; manufacturer not listed; cooldown not listed"
+    }
+  ],
+  "fixes": [
+    {
+      "name": "Nayuta",
+      "field": "el",
+      "to": "A",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Listed as Wind"
+    },
+    {
+      "name": "Nayuta",
+      "field": "mf",
+      "to": "Pil",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Listed under Pilgrim reruns"
+    },
+    {
+      "name": "Anis: Star",
+      "field": "el",
+      "to": "E",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history"
+    },
+    {
+      "name": "Anis: Star",
+      "field": "wp",
+      "to": "RL",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history"
+    },
+    {
+      "name": "Anis: Star",
+      "field": "cls",
+      "to": "D",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history"
+    },
+    {
+      "name": "Anis: Star",
+      "field": "tag",
+      "to": "overspec",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Her banner is listed as Over-Spec"
+    },
+    {
+      "name": "Anis: Star",
+      "field": "untag",
+      "to": "limited",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history",
+      "note": "Over-Spec units go on the Pilgrim / Over-spec wishlist"
+    }
+  ],
+  "banners": [
+    {
+      "name": "Sky pick-up",
+      "unit": "Sky",
+      "start": "2026-11-19T18:00:00+09:00",
+      "ends": "2026-12-03T04:59:00+09:00",
+      "source": "https://x.com/NIKKE_en/status/2123302907835736206",
+      "note": "Official: 19 Nov after maintenance to 3 Dec 04:59 KST"
+    },
+    {
+      "name": "Scarlet: Goddeath pick-up",
+      "unit": "Scarlet: Goddeath",
+      "start": "2026-11-05T05:00:00+09:00",
+      "ends": "2026-11-26T04:59:00+09:00",
+      "source": "https://bannerhistory.app/en/nikke-pickup-history"
+    }
+  ],
+  "news": [
+    {
+      "title": "Sky's pick-up end date is confirmed: 3 Dec, 04:59 Korea time (your app already had it)",
+      "date": "19 Nov",
+      "source": "https://x.com/NIKKE_en/status/2123302907835736206"
+    },
+    {
+      "title": "4th Anniversary added Marian: Queen and Scarlet: Goddeath (new Pilgrims); Rapunzel: Sanctuary was free until 19 Nov",
+      "date": "29 Oct",
+      "source": "https://metammo.com/nikke-guide"
+    },
+    {
+      "title": "Champion Arena official Season 2 opened with the 19 Nov update",
+      "date": "19 Nov",
+      "source": "https://www.invenglobal.com/articles/28822/goddess-of-victory-nikke-nov-19-update-adds-pick-up-banner-for-new-nikke-sky"
+    }
+  ],
+  "sources": [
+    "https://bannerhistory.app/en/nikke-pickup-history",
+    "https://metammo.com/nikke-guide",
+    "https://premium.gamepedia.jp/hobby/?p=298235",
+    "https://www.invenglobal.com/articles/28822/goddess-of-victory-nikke-nov-19-update-adds-pick-up-banner-for-new-nikke-sky",
+    "https://x.com/NIKKE_en/status/2123302907835736206"
+  ],
+  "events": [
+    {
+      "name": "SKY ON THE ROCK",
+      "kind": "Story event",
+      "start": "2026-11-19T15:00:00+09:00",
+      "end": "2026-12-03T04:59:00+09:00",
+      "source": "https://premium.gamepedia.jp/hobby/?p=298235",
+      "note": "Starts after the 19 Nov maintenance"
+    },
+    {
+      "name": "Coordinated Operation: Land Eater",
+      "kind": "Co-op boss",
+      "start": "2026-11-19T15:00:00+09:00",
+      "end": "2026-12-03T04:59:00+09:00",
+      "source": "https://www.invenglobal.com/articles/28822/goddess-of-victory-nikke-nov-19-update-adds-pick-up-banner-for-new-nikke-sky",
+      "note": "Rewards claimable until 3 Dec 04:59 KST"
+    },
+    {
+      "name": "FLIGHT D-DAY",
+      "kind": "7-day login event",
+      "start": "2026-11-19T15:00:00+09:00",
+      "end": "2026-12-03T04:59:00+09:00",
+      "source": "https://www.invenglobal.com/articles/28822/goddess-of-victory-nikke-nov-19-update-adds-pick-up-banner-for-new-nikke-sky",
+      "note": "Log in on 7 days for recruit vouchers and materials"
+    }
+  ]
+}
