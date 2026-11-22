@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "checked": "2026-11-22T22:20:00Z",
-  "summary": "First check: 30 Nikkes released since the built-in data was put together, corrections for Nayuta and Anis: Star, and the current events (SKY ON THE ROCK, the Land Eater Coordinated Operation and the FLIGHT D-DAY login event). Sky's banner date is confirmed.",
+  "version": 3,
+  "checked": "2026-11-22T22:40:00Z",
+  "summary": "40 Nikkes missing from the built-in data (including Marian: Queen and Quency: Escape Queen), 17 corrections, and the current events (SKY ON THE ROCK, the Land Eater Coordinated Operation and FLIGHT D-DAY). Sky's banner date is confirmed.",
   "units": [
     {
       "name": "Marian: Queen",
@@ -488,6 +488,159 @@
       "tags": [],
       "source": "https://bannerhistory.app/en/nikke-pickup-history",
       "note": "Pick-up from 2026-01-15; manufacturer not listed; cooldown not listed"
+    },
+    {
+      "name": "Quency: Escape Queen",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "SMG",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Mihara",
+      "rarity": "SR",
+      "burst": 3,
+      "cd": 40,
+      "el": "W",
+      "wp": "AR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Belorta",
+      "rarity": "SR",
+      "burst": 2,
+      "cd": null,
+      "el": "E",
+      "wp": "RL",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "Mica",
+      "rarity": "SR",
+      "burst": 1,
+      "cd": null,
+      "el": "A",
+      "wp": "RL",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "N102",
+      "rarity": "SR",
+      "burst": 1,
+      "cd": null,
+      "el": "W",
+      "wp": "RL",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "Kurumi",
+      "rarity": "SR",
+      "burst": 1,
+      "cd": null,
+      "el": "I",
+      "wp": "AR",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "Delta",
+      "rarity": "SR",
+      "burst": 2,
+      "cd": null,
+      "el": "A",
+      "wp": "SR",
+      "cls": "D",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "Claire",
+      "rarity": "SR",
+      "burst": 1,
+      "cd": null,
+      "el": "E",
+      "wp": "RL",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "Aigis",
+      "rarity": "SR",
+      "burst": 2,
+      "cd": null,
+      "el": "I",
+      "wp": "SMG",
+      "cls": "S",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [
+        "limited",
+        "collab"
+      ],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Persona collaboration; Shown on ShiftyPad, the official NIKKE site; cooldown not listed"
+    },
+    {
+      "name": "Ein",
+      "rarity": "SSR",
+      "burst": 3,
+      "cd": 40,
+      "el": "E",
+      "wp": "SR",
+      "cls": "A",
+      "mf": "?",
+      "squad": "",
+      "tier": "?",
+      "tags": [],
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
     }
   ],
   "fixes": [
@@ -536,6 +689,76 @@
       "to": "limited",
       "source": "https://bannerhistory.app/en/nikke-pickup-history",
       "note": "Over-Spec units go on the Pilgrim / Over-spec wishlist"
+    },
+    {
+      "name": "Mast: Romantic Maid",
+      "field": "wp",
+      "to": "MG",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Trony",
+      "field": "wp",
+      "to": "SR",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Mori",
+      "field": "wp",
+      "to": "AR",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Mori",
+      "field": "cls",
+      "to": "D",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Clay",
+      "field": "wp",
+      "to": "SMG",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Clay",
+      "field": "cls",
+      "to": "S",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Anis",
+      "field": "wp",
+      "to": "RL",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Anis",
+      "field": "cls",
+      "to": "D",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Ether",
+      "field": "wp",
+      "to": "SG",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
+    },
+    {
+      "name": "Ether",
+      "field": "cls",
+      "to": "D",
+      "source": "https://www.blablalink.com/shiftyspad/nikke-list",
+      "note": "Shown on ShiftyPad, the official NIKKE site"
     }
   ],
   "banners": [
@@ -576,6 +799,7 @@
     "https://bannerhistory.app/en/nikke-pickup-history",
     "https://metammo.com/nikke-guide",
     "https://premium.gamepedia.jp/hobby/?p=298235",
+    "https://www.blablalink.com/shiftyspad/nikke-list",
     "https://www.invenglobal.com/articles/28822/goddess-of-victory-nikke-nov-19-update-adds-pick-up-banner-for-new-nikke-sky",
     "https://x.com/NIKKE_en/status/2123302907835736206"
   ],
