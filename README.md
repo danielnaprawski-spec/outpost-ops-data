@@ -24,3 +24,7 @@ Not affiliated with SHIFT UP or Level Infinite.
 | `news` | Headlines: `title`, `date`, `source`. |
 
 Every item links to the source it came from. A `?` or `null` means the source didn't say.
+
+## roster.enc.json
+
+The owner's own NIKKE roster, for syncing to their Android copy of Outpost Ops. It is encrypted with AES-256-GCM and can only be opened with the sync key held in the owner's apps. It contains no readable data.
